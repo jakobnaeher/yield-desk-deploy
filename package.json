@@ -1,0 +1,17 @@
+{
+  "name": "tokenised-fixed-income",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:turbo": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "start": "next start -p $PORT"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  }
+}
